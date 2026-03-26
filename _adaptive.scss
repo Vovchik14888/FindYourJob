@@ -1,0 +1,278 @@
+@media screen and (max-width: 400px) {
+    .headerfirst {
+        width: 100% !important;
+        max-width: 283px !important;
+        
+        &_container {
+            width: 100% !important;
+            max-width: 283px !important;
+            display: flex !important;
+            justify-content: space-between !important;
+            
+            &--img {
+                margin-left: -20px !important;
+            }
+
+            &--img1 {
+                display: inline-block !important;
+                padding-left: 170px !important;
+                cursor: pointer !important;
+            }
+
+
+            &_nav {
+                display: none !important;
+            }
+
+            &_box {
+                display: none !important;
+            }
+        }
+    }
+
+    .headersecond {
+        width: 100% !important;
+        max-width: 290px !important;
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+
+        &_container {
+            width: 100%;
+            max-width: 290px !important;
+
+            &--title {
+                margin-top: -80px !important;
+                font-size: 24px !important;       
+                max-width: 300px;     
+                text-align: left;      
+                margin-left: 20px !important; 
+            }
+
+            &--text {
+                width: 100% !important;
+                margin-left: 20px !important;
+                font-size: 16px !important;
+                max-width: 290px !important;
+            }
+
+            &_box {
+                width: 100% !important;
+                max-width: 290px !important;
+                margin-left: 15px !important;
+
+                &--btn {
+                    width: 100% !important;
+                    max-width: 68px !important;
+                    height: 45px !important;
+                    
+                    &--img {
+                        width: 100% !important;
+                        max-width: 20px !important;
+                        height: 20px !important;
+                        margin-left: 5px !important;
+                    }
+
+                    &--text {
+                        display: none;
+                    }
+                }
+            }
+
+            &_box2 {
+                width: 100% !important;
+                max-width: 259px !important;
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+
+                &--text {
+                    padding-left: 110px !important;
+                }
+
+                &_box {
+                    width: 100% !important;
+                    max-width: 259px !important;
+                    display: flex !important;
+                    justify-content: space-between !important;
+                    gap: 10px !important;
+                    margin-left: 20px !important;
+                    margin-bottom: 50px !important;
+                }
+            }
+        }
+
+        &--img {
+            width: 100% !important;
+            max-width: 252px !important;
+            margin-left: 20px !important;
+            margin-bottom: 36px !important;
+        }
+    }
+
+    .categories {
+        width: 100% !important;
+        max-width: 166px !important;
+
+        &--title {
+            margin-left: 23px !important;
+            margin-bottom: 50px !important;
+        }
+
+        &_container{
+            width: 100% !important;
+            max-width: 166px !important;
+            margin-bottom: -50px !important;
+            display: grid !important;
+            grid-template-columns: 1fr !important;
+
+            &_box {
+                margin-top: -45px !important;
+            }
+        }
+    }
+
+   .vacancia {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 40px 0 0 0 !important;
+        padding: 0 15px !important;
+
+        &--title {
+            margin: 0 0 20px 0 !important; // Прибираємо той великий margin-left
+            text-align: center !important;
+            font-size: 20px !important;
+        }
+
+        &_container {
+            max-width: 100% !important;
+            gap: 15px !important;
+
+            &_boxs {
+                max-width: 100% !important;
+                margin-left: 0 !important;
+
+                &_subbox {
+                    max-width: 100% !important;
+                    padding: 20px 15px !important;
+                    display: flex !important;
+                    flex-direction: column !important; // Головне: все в стовпчик
+                    align-items: flex-start !important;
+                    gap: 15px !important;
+
+                    &_box1 {
+                        flex-direction: column !important; // Лого, назва, ціна — один під одним
+                        align-items: flex-start !important;
+                        gap: 10px !important;
+                        width: 100% !important;
+                        max-width: 100% !important;
+
+                        &--img {
+                            width: 100% !important;
+                            max-width: 100px !important;
+                            margin: 0 auto;
+                            margin-bottom: 30px !important;
+                        }
+
+                        &_box {
+                            max-width: 100% !important; // Назва вакансії на всю ширину
+
+                            &--title {
+                                margin: 0 auto;
+                                margin-bottom: 10px !important;
+                            }
+
+                            &--text {
+                               margin: 0 auto !important;
+                            }
+                        }
+                        
+                        &--btn {
+                            width: 100% !important; // Кнопка з ціною на всю ширину
+                            max-width: 113px !important;
+                            margin: 0 auto !important;
+                            margin-top: 30px !important;
+                        }
+                    }
+
+                    &_box2 {
+                        margin-left: 78px !important;
+                        flex-wrap: wrap !important; // Теги (React, Sass) будуть переноситись
+                        justify-content: flex-start !important;
+                        max-width: 100% !important;
+                        gap: 8px !important;
+                        margin-bottom: 30px !important;
+
+                        &--text {
+                            width: 100% !important; // Слово "Требования" окремим рядком
+                            margin-left: 50px !important;
+                            margin-bottom: 5px !important;
+                        }
+                    }
+
+                    &--btn {
+                        width: 100% !important; // "Подробнее" на всю ширину
+                    }
+                }
+            }
+        }
+
+        &--btn {
+            width: 100% !important;
+            max-width: 193px !important;
+            margin: 0 auto !important;
+            margin-top: 30px !important;
+            margin-left: 90px !important;
+            margin-bottom: 50px !important;
+        }
+    }
+
+    .subscribe {
+        padding: 50px 16px !important; // Отступы секции из макета
+        background-color: #F8F9FB;
+        width: 100% !important;
+
+        &_container {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            text-align: center;
+
+            &--text {
+                width: 100% !important;
+                max-width: 290px !important;
+                margin: 0 auto !important;
+            }
+
+            &_box {
+                width: 100% !important;
+                max-width: 290px !important;
+
+                &--btn {
+                    width: 100% !important;
+                    max-width: 75px !important;
+
+                    &--text {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+
+    .contacts {
+        width: 100% !important;
+        max-width: 166px !important;
+        display: grid !important;
+
+        &_box1 {
+            margin-bottom: 30px !important;    
+        }
+
+        &_box2 {
+            margin-bottom: 30px !important;
+        }
+
+        &_box3 {
+            margin-bottom: 30px !important;
+        }
+    }
+}

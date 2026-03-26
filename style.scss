@@ -1,0 +1,701 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+        background-color: #F2F3F6;
+
+        .headerfirst {
+            width: 100%;
+            max-width: 1145px;
+            margin: 0 auto; 
+
+            &_container {
+                width: 100%;
+                max-width: 1145px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-top: 44px;
+                padding-bottom: 75px;
+
+                &--img1 {
+                    display: none;
+                }
+
+                &_nav {
+                    width: 100%;
+                    max-width: 250px;
+                    display: flex;
+                    justify-content: space-between;
+
+                    &--link {
+                        font-family: Fira Sans;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        color: #111238;
+                        text-decoration: none;
+                        transition: all 0.3s ease; 
+
+                        &:hover {
+                            color: #1A75E8;
+                        }
+                    }
+                }
+
+                &_box {
+                    width: 100%;
+                    max-width: 310px;
+                    display: flex;
+                    justify-content: space-between;
+
+                    &--btn1 {
+                        width: 155px;
+                        height: 49px;
+                        font-family: Fira Sans;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        background-color: #F2F3F6;
+                        color: #111238;
+                        border: none;
+                        cursor: pointer;
+                    }
+
+                    &--btn2 {
+                        width: 155px;
+                        height: 49px;
+                        font-family: Fira Sans;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        background-color: #1A75E8;
+                        color: #FFFFFF;
+                        border: none;
+                        border-radius: 5px;
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+
+        .headersecond {
+            width: 100%;
+            max-width: 1132px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+
+            &_container {
+                width: 100%;
+                max-width: 460px;
+                padding-top: 43px;
+
+                &--title {
+                    font-family: Fira Sans;
+                    font-weight: 900;
+                    font-size: 44px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #111238;
+                    padding-bottom: 15px;
+                }
+
+                &--text {
+                    font-family: Fira Sans;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 140%;
+                    letter-spacing: 0%;
+                    color: #111238;
+                    padding-bottom: 30px;
+                }
+
+                &_box {
+                    width: 100%;
+                    max-width: 447px;
+                    height: 70px;
+                    display: flex;
+                    justify-content: space-between;
+                    background-color: #FFFFFF;
+                    box-shadow: 0px 4px 25px 0px #0F11381A;
+                    border-radius: 5px;
+
+                    &--input {
+                        width: 211px;
+                        height: 49px;
+                        background-color: #FFFFFF;
+                        border: none;
+                        padding-top: 25px;
+                        border-radius: 5px;
+                        padding-left: 25px;
+
+                        &--place {
+                            font-family: Fira Sans;
+                            font-weight: 400;
+                            font-size: 16px;
+                            line-height: 100%;
+                            letter-spacing: 0%;
+                            color: #B2B2B2;
+                        }
+                    }
+
+                    &--btn {
+                        width: 211px;
+                        height: 49px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        background-color: #1A75E8;
+                        font-family: Fira Sans;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        color: #FFFFFF;
+                        border-radius: 5px;
+                        margin-top: 10px;
+                        margin-right: 10px;
+                        border: none;
+                        cursor: pointer;
+
+                        &--img {
+                            width: 100%;
+                            max-width: 15px;
+                            height: 15px;
+                            margin-right: 5px;
+                        }
+                    }
+                }
+
+                &_box2 {
+                    width: 100%;
+                    max-width: 360px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    padding-top: 25px;
+                    padding-left: 10px;
+                    gap: 15px;
+
+                    &--text {
+                        font-family: Fira Sans;
+                        font-weight: 400;
+                        font-size: 14px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        color: #B2B2B2;
+                    }
+
+                    &_box {
+                        width: 100%;
+                        max-width: 259px;
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 10px;
+
+                        &--btn {
+                            width: 83px;
+                            height: 27px;
+                            font-family: Fira Sans;
+                            font-weight: 400;
+                            font-size: 14px;
+                            line-height: 100%;
+                            letter-spacing: 0%;
+                            color: #B2B2B2;
+                            background-color: #F2F3F6;
+                            border-radius: 5px;
+                            border: 1px solid #B2B2B2;
+                            cursor: pointer;
+                        }
+                    }
+                }
+            }
+        }
+}
+
+main {
+    .categories {
+        width: 100%;
+        max-width: 1146px;
+        margin: 0 auto;
+
+        &--title {
+            font-family: Fira Sans;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #111238;
+            padding-top: 70px;
+            padding-bottom: 40px;
+        }
+
+        &_container {
+            width: 100%;
+            max-width: 1146px;
+            display: flex;
+            justify-content: space-between;
+
+            &_box {
+                width: 100%;
+                max-width: 166px;
+                height: 128px;
+                background-color: #F2F3F6;
+                display: grid;
+                justify-items: center;
+                align-content: center;
+                row-gap: 15px;
+                margin-bottom: 80px;
+                border-radius: 10px;
+                transition: all 0.3s ease; 
+                cursor: pointer;
+
+                &--text {
+                    font-family: Fira Sans;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    text-align: center;
+                    color: #111238;
+                }
+
+                &--svg {
+                    // Мы обращаемся к тегам <path>, которые лежат внутри вашего <svg>
+                    path {
+                    fill: #111238;           // Устанавливаем начальный темный цвет иконки
+                    transition: fill 0.3s;   // Говорим браузеру: "меняй этот цвет плавно"
+                    }
+                }
+
+                // Теперь магия ховера:
+                &:hover {
+                    background-color: #1A75E8; // Меняем фон карточки на синий
+
+                    // В момент ховера находим путь внутри SVG и красим в белый
+                    .categories_container_box--svg path {
+                    fill: #FFFFFF; 
+                    }
+
+                    // И текст тоже в белый
+                    .categories_container_box--text {
+                    color: #FFFFFF;
+                    }
+                }
+                }
+            }
+    }
+
+    .vacancia {
+        width: 100%;
+        max-width: 1146px;
+        margin: 0 auto;
+        margin-top: 70px;
+
+        &--title {
+            font-family: Fira Sans;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #111238;
+            padding-bottom: 40px;
+        }
+
+        &_container {
+            width: 100%;
+            max-width: 1146px;
+            display: grid;
+            row-gap: 20px;
+
+            &_boxs {
+                width: 100%;
+                max-width: 1146px;
+                border: 1px solid #C5C9D4;
+                border-radius: 10px;
+
+                &_subbox {
+                    width: 100%;
+                    max-width: 1061px;
+                    margin: 0 auto;
+                    padding-top: 30px;
+                    padding-bottom: 30px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    &_box1 {
+                        width: 100%;
+                        max-width: 452px;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+
+                        &_box {
+                            width: 100%;
+                            max-width: 173px;
+                            display: grid;
+                            row-gap: 10px;
+
+                            &--title {
+                                font-family: Fira Sans;
+                                font-weight: 700;
+                                font-size: 16px;
+                                line-height: 100%;
+                                letter-spacing: 0%;
+                                color: #111238;
+                            }
+
+                            &--text {
+                                font-family: Fira Sans;
+                                font-weight: 400;
+                                font-size: 14px;
+                                line-height: 100%;
+                                letter-spacing: 0%;
+                                color: #111238;
+                            }
+                        }
+
+                        &--btn {
+                            font-family: Fira Sans;
+                            font-weight: 700;
+                            font-size: 16px;
+                            line-height: 100%;
+                            letter-spacing: 0%;
+                            text-align: center;
+                            color: #FFFFFF;
+                            background-color: #1A75E8;
+                            border-radius: 5px;
+                            border: none;
+                            width: 113px;
+                            height: 39px;
+                            cursor: pointer;
+                        }
+                    }
+
+                    &_box2 {
+                        width: 100%;
+                        max-width: 281px;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        gap: 10px;
+
+                        &--text {
+                            font-family: Fira Sans;
+                            font-weight: 400;
+                            font-size: 14px;
+                            line-height: 100%;
+                            letter-spacing: 0%;
+                            color: #B2B2B2;
+                            padding-right: 5px;
+                        }
+
+                        &--btn {
+                            font-family: Fira Sans;
+                            font-weight: 400;
+                            font-size: 14px;
+                            line-height: 100%;
+                            letter-spacing: 0%;
+                            color: #B2B2B2;
+                            background-color: #FFFFFF;
+                            border: 1px solid #B2B2B2;
+                            border-radius: 5px;
+                            width: 56px;
+                            height: 27px;
+                            cursor: pointer;
+                        }
+                    }
+
+                    &--btn {
+                        font-family: Fira Sans;
+                        font-weight: 400;
+                        font-size: 14px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        color: #1A75E8;
+                        background-color: #FFFFFF;
+                        border: none;
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+
+        &--btn {
+            width: 193px;
+            height: 49px;
+            font-family: Fira Sans;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: center;
+            color: #FFFFFF;
+            background-color: #1A75E8;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 476px;
+            margin-top: 40px;
+            margin-bottom: 80px;
+        }
+    }
+
+    .subscribe {
+        background-color: #F2F3F6;
+
+        &_container {
+            width: 100%;
+            max-width: 460px;
+            margin: 0 auto;
+            padding-top: 90px;
+            padding-bottom: 90px;
+
+            &--title {
+                font-family: Fira Sans;
+                font-weight: 900;
+                font-size: 36px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #111238;
+                padding-bottom: 20px;
+            }
+
+            &--text {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 18px;
+                line-height: 140%;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #111238;
+                padding-bottom: 40px;
+            }
+
+            &_box {
+                width: 447px;
+                height: 70px;
+                margin: 0 auto;
+                background-color: #FFFFFF;
+                box-shadow: 0px 4px 25px 0px #0F11381A;
+                border-radius: 5px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                &--input {
+                    font-family: Fira Sans;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #B2B2B2;
+                    background-color: #FFFFFF;
+                    border: none;
+                    padding-left: 25px;
+                }
+
+                &--btn {
+                    width: 181px;
+                    height: 49px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 10px;
+                    margin-right: 10px;
+                    cursor: pointer;
+                    background-color: #1A75E8;
+                    border-radius: 5px;
+                    border: none;
+                    font-family: Fira Sans;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #FFFFFF;
+                }
+            }
+        }
+    }
+}
+
+footer {
+    .contacts {
+        width: 100%;
+        max-width: 1146px;
+        margin: 0 auto;
+        padding-bottom: 72px;
+        display: flex;
+        justify-content: space-between;
+        padding-top: 70px;
+
+        &_box1 {
+            width: 100%;
+            max-width: 166px;
+            display: grid;
+            row-gap: 10px;
+
+            &--img {
+                width: 100%;
+                max-width: 131px;
+                padding-bottom: 23px;
+            }
+
+            &--subtext {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 140%;
+                letter-spacing: 0%;
+                color: #B2B2B2;
+            }
+
+            &--text {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 140%;
+                letter-spacing: 0%;
+                color: #B2B2B2;
+            }
+        }
+
+        &_box2 {
+            width: 100%;
+            max-width: 157px;
+
+            &--title {
+                font-family: Fira Sans;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+            }
+
+            &--subtext {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+                margin-top: 15px;
+                margin-bottom: 10px;
+            }
+
+            &--text {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+            }
+        }
+
+        &_box3 {
+            width: 100%;
+            max-width: 165px;
+
+            &--title {
+                font-family: Fira Sans;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+            }
+
+            &--subtext {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+                margin-top: 15px;
+                margin-bottom: 10px;
+            }
+
+            &--text {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+                margin-bottom: 10px;
+            }
+
+            &--texts {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+            }
+        }
+
+        &_box4 {
+            width: 100%;
+            max-width: 149px;
+
+            &--title {
+                font-family: Fira Sans;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+            }
+
+            &--subtext {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+                margin-top: 15px;
+                margin-bottom: 10px;
+            }
+
+            &--text {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+                margin-bottom: 10px;
+            }
+
+            &--texts {
+                font-family: Fira Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #111238;
+            }
+        }
+    }
+}
+
+@import '_adaptive';
+
